@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize AI Response"
+  short_description: "Make AI responses sound natural"
+  default_prompt: "Use $humanize-ai-response to revise this reply while keeping its meaning and my voice."
