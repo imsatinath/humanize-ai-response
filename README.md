@@ -21,6 +21,11 @@ Run this from the project where you want to use the skill and choose your agent 
 ```sh
 npx skills add imsatinath/humanize-ai-response --skill humanize-ai-response
 ```
+or
+```sh
+npx  --registry=https://registry.npmjs.org/ skills add imsatinath/humanize-ai-response --skill humanize-ai-response
+
+```
 
 For a manual install, copy the whole skill folder into your agent’s skills directory. In Codex, the project path is `.agents/skills/humanize-ai-response/SKILL.md`. Keep the `references/` folder alongside `SKILL.md`.
 
